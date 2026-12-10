@@ -1,0 +1,14 @@
+<html>
+    <head><title>Example of button</title></head>
+    <body>
+        <h2>Magic button</h2>
+        <p>click the below button to know one thing about you</p>
+        <button oneclic ="alert('you are happy!')">click me</button>
+        <br>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/heU90VY5ohA?si=aicsCsvztDzB6-FY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        
+
+    </body>
+</html>
+<html>
+   

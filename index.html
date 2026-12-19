@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Application</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        #quizheading{
+            background-color: aqua;
+            padding:10px;
+            margin: 10px;
+            font-size: 30px;
+        }
+
+        #quiz_q_a{
+            background-color: rgb(43, 0, 255);
+            color: white;
+            padding:10px;
+            margin: 10px;
+            font-size: 20px;
+        }
+
+        button{
+            padding:8px 15px;
+            margin:5px;
+            cursor:pointer;
+        }
+
+        #Next{
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="quizheading">
+        <h1>Quiz</h1>
+    </div>
+
+    <div id="quiz_q_a">
+        <p id="question"></p>
+        <button id="Option1" onclick="checkans(this.innerHTML)"></button>
+        <button id="Option2" onclick="checkans(this.innerHTML)"></button>
+        <button id="Option3" onclick="checkans(this.innerHTML)"></button>
+        <button id="Option4" onclick="checkans(this.innerHTML)"></button>
+    </div>
+
+    <br>
+    <button id="Next" onclick="changeque()">Next</button>
+
+    <div id="dpoints">
+        <p id="points">Score: 0</p>
+    </div>
+
+<script>
+    var ans = "";
+    var q_num = 1;
+    var score = 0;
+
+    window.onload = changeque;
+
+    function changeque(){
+
+        if(q_num == 1){
+            document.getElementById("question").innerHTML =
+            "1. What is the capital of India?";
+
+            document.getElementById("Option1").innerHTML = "Delhi";
+            document.getElementById("Option2").innerHTML = "Ahmedabad";
+            document.getElementById("Option3").innerHTML = "Chennai";
+            document.getElementById("Option4").innerHTML = "Mumbai";
+
+            ans = "Delhi";
+        }
+
+        else if(q_num == 2){
+            document.getElementById("question").innerHTML =
+            "2. what is the capital of maharashtra?";
+
+            document.getElementById("Option1").innerHTML = "pune";
+            document.getElementById("Option2").innerHTML = "ahmednagar";
+            document.getElementById("Option3").innerHTML = "nashik";
+            document.getElementById("Option4").innerHTML = "mumbai";
+
+            ans = "mumbai";
+        }
+
+        q_num++;
+    }
+
+    function checkans(selected){
+        if(selected == ans){
+            score++;
+        }
+
+        document.getElementById("points").innerHTML =
+        "Score: " + score;
+    }
+
+</script>
+
+</body>
+</html>
